@@ -207,7 +207,7 @@
   /* --- Pricing --- */
   .plan{
     border-top: 1px solid var(--line);
-    padding: 28px 0;
+    padding: 24px 0 22px;
   }
   .plan:first-of-type{ border-top: none; padding-top: 0; }
   .plan-head{
@@ -225,11 +225,12 @@
     color: var(--ink-900);
     white-space: nowrap;
   }
-  .plan-desc{ font-size: 13.5px; color: var(--ink-600); margin-bottom: 6px; line-height: 1.9; }
+  .plan-desc{ font-size: 13.5px; color: var(--ink-600); margin-bottom: 0; line-height: 1.9; }
   .plan-meta{ font-size: 12px; color: var(--ink-400); }
+  .pricing-lead{ font-size: 13.5px; color: var(--ink-600); line-height: 1.9; margin: -16px 0 36px; }
   .pricing-note{
-    margin-top: 24px;
-    padding-top: 20px;
+    margin-top: 0;
+    padding-top: 18px;
     border-top: 1px solid var(--line);
     font-size: 12.5px;
     color: var(--ink-400);
@@ -325,7 +326,6 @@
     .card{ padding: 40px 22px; }
     .br-mobile{ display: inline; }
     .about p{ font-size: 14.5px; }
-    .plan-desc{ font-size: 13px; }
   }
 </style>
 </head>
@@ -391,44 +391,48 @@
       <div class="content-col">
       <p class="eyebrow">PRICE LIST</p>
       <h2>料金プラン</h2>
+      <p class="pricing-lead">SNS、活動紹介、HP掲載など、用途に合わせて制作します。<br>尺・本数・日数は、お気軽にご相談ください。</p>
 
       <div class="plan">
         <div class="plan-head">
-          <span class="plan-name">① トライアル</span>
-          <span class="plan-price">¥15,000（税込）</span>
+          <span class="plan-name">① ベーシック</span>
+          <span class="plan-price">¥15,000〜（税込）</span>
         </div>
-        <p class="plan-desc">撮影1h＋軽編集、SNS用ショート動画1本（15〜30秒）。<br class="br-mobile">修正は軽微な調整のみ。</p>
-        <p class="plan-meta">納期 2〜3日</p>
+        <p class="plan-desc">撮るもの・場所・当日の段取りが決まっている方へ。<br>手早く撮影し、簡易テロップ入りですぐ使える形で納品します。</p>
       </div>
 
       <div class="plan">
         <div class="plan-head">
-          <span class="plan-name">② スポット</span>
+          <span class="plan-name">② イベントダイジェスト</span>
+          <span class="plan-price">¥45,000〜（税込）</span>
+        </div>
+        <p class="plan-desc">イベントの当日の様子を、1本の動画に残したい方へ。<br>当日の流れに沿って撮影し、ダイジェストにまとめます。</p>
+      </div>
+
+      <div class="plan">
+        <div class="plan-head">
+          <span class="plan-name">③ ドキュメンタリー</span>
           <span class="plan-price">¥55,000〜（税込）</span>
         </div>
-        <p class="plan-desc">半日密着撮影＋ショート動画1本（〜90秒）。<br class="br-mobile">修正1回まで。</p>
-        <p class="plan-meta">納期 1週間前後</p>
+        <p class="plan-desc">こだわりや日々の取り組みを深く伝えたい方へ。<br>話を聴き、企画構成から撮影・編集まで行います。</p>
       </div>
 
       <div class="plan">
         <div class="plan-head">
-          <span class="plan-name">③ スタンダード</span>
-          <span class="plan-price">¥98,000〜（税込）</span>
+          <span class="plan-name">④ マンスリー</span>
+          <span class="plan-price">ご相談</span>
         </div>
-        <p class="plan-desc">1日密着撮影＋ショート1本＋ミドル（ダイジェスト）1本。修正2回まで。</p>
-        <p class="plan-meta">納期 10日前後</p>
+        <p class="plan-desc">毎月、動画を出し続けたい方へ。<br>長く関わり、資産となる映像を一緒に積み上げます。</p>
       </div>
 
-      <div class="plan">
+      <div class="plan plan-other">
         <div class="plan-head">
-          <span class="plan-name">④ フル</span>
-          <span class="plan-price">¥180,000〜（税込）</span>
+          <span class="plan-name">その他のご相談</span>
         </div>
-        <p class="plan-desc">複数日密着取材＋ロング動画1本＋ショート2〜3本＋<br class="br-mobile">スチール提供。<br>修正は合理的範囲（本数・尺はご相談に応じて調整）。</p>
-        <p class="plan-meta">納期 案件規模に応じてご相談</p>
+        <p class="plan-desc">写真撮影（店内・空間・商品など）／撮影のみ（編集はお任せ）<br>お気軽にご相談ください。</p>
       </div>
 
-      <p class="pricing-note">※ 上記はあくまで目安です。<br class="br-mobile">納品尺や本数、撮影日数などお気軽にご相談ください。</p>
+      <p class="pricing-note">※ 金額は目安です。<br class="br-mobile">ご依頼内容を伺い、適したプランをご案内することも可能です。<br>旭川市外への出張や、雪山などの過酷環境での撮影も可能です。<br class="br-mobile">詳細を伺い、別途お見積りします。</p>
       </div>
     </div>
   </section>
@@ -498,7 +502,7 @@
     <div class="card cta">
       <p class="eyebrow">CONTACT</p>
       <h2>お仕事のご依頼・ご相談は、<br>お気軽にDMまでどうぞ。</h2>
-      <p>まずは丁寧にお話をうかがうところから始めます。<br>ジャンルを問わず、お気軽にご相談ください。</p>
+      <p>まずは丁寧にお話を伺うところから始めます。<br>ジャンルを問わず、お気軽にご相談ください。</p>
       <p class="cta-principle">過剰な演出や、事実と違う見せ方はしません。<br>丁寧に、残します。</p>
       <a href="https://ig.me/m/2.yuta" class="cta-button" target="_blank" rel="noopener">Instagram DMで相談する</a>
       <div>
