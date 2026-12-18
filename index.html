@@ -225,14 +225,14 @@
     color: var(--ink-900);
     white-space: nowrap;
   }
-  .plan-desc{ font-size: 13.5px; color: var(--ink-600); margin-bottom: 0; line-height: 1.9; }
+  .plan-desc{ font-size: min(13.5px, calc((100vw - 44px) / 27.3)); color: var(--ink-600); margin-bottom: 0; line-height: 1.9; }
   .plan-meta{ font-size: 12px; color: var(--ink-400); }
-  .pricing-lead{ font-size: 13.5px; color: var(--ink-600); line-height: 1.9; margin: -16px 0 36px; }
+  .pricing-lead{ font-size: min(13.5px, calc((100vw - 44px) / 27.8)); color: var(--ink-600); line-height: 1.9; margin: -16px 0 36px; }
   .pricing-note{
     margin-top: 0;
     padding-top: 18px;
     border-top: 1px solid var(--line);
-    font-size: 12.5px;
+    font-size: min(12.5px, calc((100vw - 44px) / 29));
     color: var(--ink-400);
     line-height: 1.8;
   }
@@ -325,6 +325,7 @@
     section{ padding: 72px 0; }
     .card{ padding: 40px 22px; }
     .br-mobile{ display: inline; }
+    .cap-sep{ display: none; }
     .about p{ font-size: 14.5px; }
   }
 </style>
@@ -370,17 +371,17 @@
             <div class="works-thumb video-frame">
               <iframe class="video-embed" src="https://www.youtube-nocookie.com/embed/OSVshvyJTc4?modestbranding=1&rel=0" title="縦動画①" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>
             </div>
-            <p class="works-caption">ベーシック — レザークラフト</p>
+            <p class="works-caption">ベーシック<span class="cap-sep"> — </span><br class="br-mobile">レザークラフト</p>
           </div>
           <div>
             <div class="works-thumb video-frame">
               <iframe class="video-embed" src="https://www.youtube-nocookie.com/embed/3ozHTcnGyAM?modestbranding=1&rel=0" title="縦動画②" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>
             </div>
-            <p class="works-caption">ドキュメンタリー — 工務店</p>
+            <p class="works-caption">ドキュメンタリー<span class="cap-sep"> — </span><br class="br-mobile">工務店</p>
           </div>
         </div>
 
-        <p class="works-note">ジャンルを問わず、全国対応。<br>撮影・編集ともに一人で担当しています。<br>繁忙期・急なご依頼にも、できる限り日程を合わせて対応します。</p>
+        <p class="works-note">ジャンルを問わず、全国対応。<br>撮影・編集ともに一人で担当しています。<br>繁忙期・急なご依頼にも、できる限り日程を<br class="br-mobile">合わせて対応します。</p>
       </div>
     </div>
   </section>
@@ -398,7 +399,7 @@
           <span class="plan-name">① ベーシック</span>
           <span class="plan-price">¥15,000〜（税込）</span>
         </div>
-        <p class="plan-desc">撮るもの・場所・当日の段取りが決まっている方へ。<br>手早く撮影し、簡易テロップ入りですぐ使える形で納品します。</p>
+        <p class="plan-desc">撮るもの・場所・当日の段取りが決まっている方へ。<br>手早く撮影し、すぐ使える形で納品します。</p>
       </div>
 
       <div class="plan">
@@ -429,10 +430,9 @@
         <div class="plan-head">
           <span class="plan-name">その他のご相談</span>
         </div>
-        <p class="plan-desc">写真撮影（店内・空間・商品など）／撮影のみ（編集はお任せ）<br>お気軽にご相談ください。</p>
+        <p class="plan-desc">写真撮影（空間・商品など）／旭川市外への出張／<br>雪山などの過酷環境での撮影も可能です。<br>お気軽にご相談ください。</p>
       </div>
 
-      <p class="pricing-note">※ 金額は目安です。<br class="br-mobile">ご依頼内容を伺い、適したプランをご案内することも可能です。<br>旭川市外への出張や、雪山などの過酷環境での撮影も可能です。<br class="br-mobile">詳細を伺い、別途お見積りします。</p>
       </div>
     </div>
   </section>
@@ -448,7 +448,7 @@
           <span class="flow-num">01</span>
           <div>
             <p class="flow-title">ご相談</p>
-            <p class="flow-desc">Instagram DMで、ご要望やお悩みをお気軽にお聞かせください。</p>
+            <p class="flow-desc">Instagram DMで、ご要望やお悩みを<br class="br-mobile">お気軽にお聞かせください。</p>
           </div>
         </div>
 
@@ -456,7 +456,7 @@
           <span class="flow-num">02</span>
           <div>
             <p class="flow-title">お打ち合わせ</p>
-            <p class="flow-desc">初回は無料です。内容や雰囲気を、ゆっくりお聞きします。</p>
+            <p class="flow-desc">初回は無料です。内容や雰囲気を、ゆっくり<br class="br-mobile">お聞きします。</p>
           </div>
         </div>
 
@@ -480,7 +480,7 @@
           <span class="flow-num">05</span>
           <div>
             <p class="flow-title">編集・確認</p>
-            <p class="flow-desc">映像をご確認いただき、プランの回数内で修正します。</p>
+            <p class="flow-desc">映像をご確認いただき、<br class="br-mobile">お見積りの内容の範囲で修正します。</p>
           </div>
         </div>
 
@@ -492,7 +492,6 @@
           </div>
         </div>
 
-        <p class="pricing-note">※ 旭川市内・東神楽町・鷹栖町・東川町・美瑛町での初回お打ち合わせは無料です。<br class="br-mobile">それ以外の地域は、対面の場合のみ往復交通費の実費を頂戴します（オンラインは無料）。</p>
       </div>
     </div>
   </section>
